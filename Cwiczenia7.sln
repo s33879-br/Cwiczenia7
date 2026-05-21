@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cwiczenia7", "Cwiczenia7\Cwiczenia7.csproj", "{A7E5DABB-3568-4E09-89AB-F336FD502964}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A7E5DABB-3568-4E09-89AB-F336FD502964}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7E5DABB-3568-4E09-89AB-F336FD502964}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7E5DABB-3568-4E09-89AB-F336FD502964}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7E5DABB-3568-4E09-89AB-F336FD502964}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
